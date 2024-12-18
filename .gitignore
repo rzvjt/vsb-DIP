@@ -1,0 +1,19 @@
+# Build output
+build/
+cmake-build-*/
+out/
+compile_commands.json
+
+# Editors / IDEs
+.vscode/
+.idea/
+.vs/
+*.user
+*.swp
+
+# Visual Studio leftovers
+x64/
+Debug/
+Release/
+*.sln
+*.vcxproj*
